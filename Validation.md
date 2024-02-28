@@ -1,2 +1,2 @@
 ![image](https://github.com/terminator2121/Project-1/assets/113136708/d40be647-5aa1-40ed-8deb-7bf1b8b7852a)
-Checked for validation with creating an account and also with the login page
+This HTML code uses client-side validation through JavaScript to ensure that essential form fields, such as username, password, and email, are filled out before submission. The validation script intercepts the form submission event and checks if the required fields are empty which triggers an alert.
