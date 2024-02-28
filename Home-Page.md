@@ -1,0 +1,2 @@
+https://csweb01.csueastbay.edu/~pq1896/Product/Homepage.html
+Used Css to make the website feel smooth and to look good. Used JavaScript libraries are incorporated to enable interactive elements and enhance user experience throughout the website. 
