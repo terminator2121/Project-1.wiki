@@ -1,1 +1,1 @@
-f
+Used templates and edited templates because it made it easier to create the website. Used same template thought the website as well.
