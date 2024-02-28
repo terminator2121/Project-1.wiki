@@ -1,1 +1,1 @@
-Used templates and edited templates because it made it easier to create the website. Used same template thought the website as well. Bootstrap's templates which let's the code achieves a visually appealing and mobile-responsive layout makes it usable for various screen sizes and devices.
+Used templates and edited templates because it made it easier to create the website. Used same template thought the website as well. Bootstrap's templates makes the code a visually appealing and mobile-responsive layout makes it usable for various screen sizes and devices.
